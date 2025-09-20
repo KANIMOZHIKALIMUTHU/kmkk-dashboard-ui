@@ -1,70 +1,124 @@
-# Getting Started with Create React App
+# Creative Upaay Dashboard
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A task management dashboard built with React, Redux, localStorage, and react-beautiful-dnd.
+This dashboard allows you to add, edit, delete, drag & drop tasks, filter them by status and category, and view filtered tasks in a professional layout.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+1. Drag & Drop tasks between columns (To Do, In Progress, Done)
 
-### `npm start`
+2. Add Task using a modal form with:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+     * Title, Description
+     * Status, Category, Priority
+     * Comments, Files
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+3. Edit Task with pre-filled modal
 
-### `npm test`
+4. Delete Task with confirmation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+5. Filter Tasks by Category and Status
 
-### `npm run build`
+6. Show Selected Items section dynamically updates with filtered tasks
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+7. Floating Add Button for quick task creation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+8. Redux + localStorage for state persistence
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+9. Professional UI with card layout and color-coded status & categories
 
-### `npm run eject`
+## Tech Stack
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* Frontend: React.js
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* State Management: Redux Toolkit
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+* Persistence: localStorage
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Drag & Drop: @hello-pangea/dnd (fork of react-beautiful-dnd)
 
-## Learn More
+* Styling: CSS (modularized per component)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Project Structure
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+creative-upaay-dashboard/
+│
+├─ src/
+│  ├─ components/
+│  │  ├─ TaskColumn/
+│  │  ├─ TaskCard/
+│  │  ├─ AddTaskModal/
+│  │  ├─ FilterPanel/
+│  │  └─ ShowSelectedItems/
+│  ├─ data/
+│  │  └─ tasks.js
+│  ├─ redux/
+│  │  ├─ store.js
+│  │  ├─ tasksSlice.js
+│  │  └─ filtersSlice.js
+│  ├─ utils/
+│  │  └─ localStorage.js
+│  ├─ App.js
+│  ├─ App.css
+│  └─ index.js
+└─ package.json
 
-### Code Splitting
+## Installation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. Clone the repository:
 
-### Analyzing the Bundle Size
+git clone https://github.com/KANIMOZHIKALIMUTHU/kmkk-dashboard-ui
+cd creative-upaay-dashboard
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
+2. Install dependencies:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+npm install
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+3. Start the development server:
 
-### Deployment
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### `npm run build` fails to minify
+Open http://localhost:3000 to view it in the browser.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Usage
+
+1. Click + Add Task to create a new task.
+
+2. Drag tasks between columns to change status.
+
+3. Click Edit on a task card to modify it.
+
+4. Click Delete to remove a task.
+
+5. Use the Filter Panel to filter tasks by category or status.
+
+6. The Show Selected Items section displays the current filtered tasks.
+
+7. All changes are saved in localStorage and persist on page refresh.
+
+## Dependencies
+
+1. react: ^18.x
+
+2. react-dom: ^18.x
+
+3. react-redux: ^8.x
+
+4. @reduxjs/toolkit: ^1.x
+
+5. @hello-pangea/dnd: ^13.x
+
+## Customization
+
+1. Update src/data/tasks.js to add initial sample tasks.
+
+2. Customize colors for status and category in TaskCard/index.js.
+
+3. Modify styling per your Figma design in component CSS files.
+
+## Live Link
+
+https://kmkk-dashboard-ui.netlify.app

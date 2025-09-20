@@ -1,0 +1,4 @@
+.selected-items{margin-top:20px;background:#fff;padding:10px;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+.selected-items h4{margin-bottom:8px;font-size:16px;color:#333;}
+.selected-items ul{list-style:none;padding:0;margin:0;}
+.selected-items li{padding:4px 0;font-size:14px;color:#555;}
